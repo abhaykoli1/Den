@@ -1,0 +1,16 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+motor>=3.5
+pydantic>=2.7
+pydantic-settings>=2.3
+python-dotenv>=1.0
+google-auth>=2.30
+PyJWT>=2.8
+email-validator>=2.1
+requests
+
+# ---- dev/test only: in-memory Mongo shim for MONGODB_URI=mongomock://... ----
+# (production local .env points to Atlas — ye sirf test/demo fallback hai)
+mongomock>=4.1
+mongomock-motor>=0.0.12
+httpx>=0.27

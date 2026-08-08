@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.cache/
+.pytest_cache/
+.DS_Store
+
+# local dev DB snapshot (mongomock persistence)
+.devdata/
